@@ -48,6 +48,24 @@ The full forecast is in the [Excel workbook](forecasts/draft-2026-12-29/13_week_
 | [Draft](forecasts/draft-2026-12-29) | December 29, 2026 | December 24, 2026 | Saved |
 | Final | January 4, 2027 | December 31, 2026 | Pending the Treasury's December 31 statement |
 
+## The App: 13-Week Cash Planner
+
+The app opens on the saved forecast and lets anyone change it. It shows the lowest balance, the chance of falling below the minimum, and the borrowing needed.
+
+| What You Can Change | How |
+| --- | --- |
+| Receipts and payments | Raise or lower any of the 16 lines by up to 50% |
+| Timing | Move all or part of a line one to four weeks earlier or later |
+| One-time items | Add up to five receipts or payments in any week |
+| Cash policy | Set the minimum balance and how sure to be of staying above it |
+| Borrowing | None, the Treasury's published plan spread evenly, or an amount for each week |
+
+It also has ready-made cases, a chart of what changed line by line, a reset button, and an Excel download with working formulas. The app only reads saved results. It does not train models or download data.
+
+To run it on your own computer: `pip install -r app/requirements.txt`, then `streamlit run app/streamlit_app.py`.
+
+After a new forecast is saved, `python src/prepare_app.py final-2027-01-04` switches the app to it. The script stops if the app's numbers do not match the saved forecast.
+
 ## How It Maps to a Company
 
 | US Treasury | A Company |
@@ -127,11 +145,12 @@ To start from newer data, run `python src/pull_treasury_data.py` and update the 
 | `data/raw` | Dated copy of the Treasury data, exactly as received, compressed |
 | `data/processed` | Daily and weekly cash by line, and every past test |
 | `forecasts` | Saved forecasts, one folder for each version |
-| `tests` | Automated checks of the calendar, data, models, and saved forecasts |
+| `app` | The 13-Week Cash Planner app and the small files it reads |
+| `tests` | Automated checks of the calendar, data, models, saved forecasts, and app |
 
 ## Coming Next
 
 - The final forecast on January 4, 2027
-- A live Streamlit app where anyone can change the assumptions
+- The app online, so anyone can use it from a link
 - A Power BI dashboard that tracks forecast against actual
 - A report and a one-page summary

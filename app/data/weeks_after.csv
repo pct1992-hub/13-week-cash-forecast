@@ -1,0 +1,65 @@
+week,line,amount
+2027-04-05,Corporate Income Taxes,5512
+2027-04-12,Corporate Income Taxes,74260
+2027-04-19,Corporate Income Taxes,5373
+2027-04-26,Corporate Income Taxes,2036
+2027-04-05,Customs and Excise Taxes,2795
+2027-04-12,Customs and Excise Taxes,7521
+2027-04-19,Customs and Excise Taxes,20887
+2027-04-26,Customs and Excise Taxes,9493
+2027-04-05,Defense Vendor Payments,10511
+2027-04-12,Defense Vendor Payments,11640
+2027-04-19,Defense Vendor Payments,12239
+2027-04-26,Defense Vendor Payments,10817
+2027-04-05,Individual Taxes Not Withheld,42298
+2027-04-12,Individual Taxes Not Withheld,257005
+2027-04-19,Individual Taxes Not Withheld,157487
+2027-04-26,Individual Taxes Not Withheld,73209
+2027-04-05,Interest on Treasury Securities,287
+2027-04-12,Interest on Treasury Securities,11629
+2027-04-19,Interest on Treasury Securities,284
+2027-04-26,Interest on Treasury Securities,32896
+2027-04-05,Medicaid and Other HHS Programs,22031
+2027-04-12,Medicaid and Other HHS Programs,20820
+2027-04-19,Medicaid and Other HHS Programs,25903
+2027-04-26,Medicaid and Other HHS Programs,16687
+2027-04-05,Medicare,9544
+2027-04-12,Medicare,10506
+2027-04-19,Medicare,12028
+2027-04-26,Medicare,79415
+2027-04-05,Other Payments,21722
+2027-04-12,Other Payments,22768
+2027-04-19,Other Payments,22678
+2027-04-26,Other Payments,26621
+2027-04-05,Other Receipts,14689
+2027-04-12,Other Receipts,14852
+2027-04-19,Other Receipts,15614
+2027-04-26,Other Receipts,21876
+2027-04-05,Payroll and Employee Benefits,7666
+2027-04-12,Payroll and Employee Benefits,10378
+2027-04-19,Payroll and Employee Benefits,7667
+2027-04-26,Payroll and Employee Benefits,17268
+2027-04-05,Social Security and SSI,1596
+2027-04-12,Social Security and SSI,34299
+2027-04-19,Social Security and SSI,33102
+2027-04-26,Social Security and SSI,39141
+2027-04-05,Tax Refunds,21329
+2027-04-12,Tax Refunds,23773
+2027-04-19,Tax Refunds,29022
+2027-04-26,Tax Refunds,17332
+2027-04-05,Unclassified Payments,4415
+2027-04-12,Unclassified Payments,4451
+2027-04-19,Unclassified Payments,4597
+2027-04-26,Unclassified Payments,4788
+2027-04-05,Veterans Programs,3259
+2027-04-12,Veterans Programs,3306
+2027-04-19,Veterans Programs,3145
+2027-04-26,Veterans Programs,22069
+2027-04-05,Withheld Income and Payroll Taxes,58912
+2027-04-12,Withheld Income and Payroll Taxes,74785
+2027-04-19,Withheld Income and Payroll Taxes,60047
+2027-04-26,Withheld Income and Payroll Taxes,64619
+2027-04-05,Customs Refunds,1685
+2027-04-12,Customs Refunds,1685
+2027-04-19,Customs Refunds,1685
+2027-04-26,Customs Refunds,1685

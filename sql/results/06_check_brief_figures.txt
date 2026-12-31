@@ -1,0 +1,12 @@
+                Line                |  Brief  | Reported | Reported Less Brief | Daily Sum | Daily Sum Less Brief | Result 
+------------------------------------+---------+----------+---------------------+-----------+----------------------+--------
+ Opening Cash, October 1, 2026      |  984046 |   984046 |                   0 |    984046 |                    0 | OK
+ Deposits, Excluding Debt Issued    | 1358785 |  1358785 |                   0 |   1358793 |                    8 | OK
+ Withdrawals, Excluding Debt Repaid | 2006972 |  2006972 |                   0 |   2006971 |                   -1 | OK
+ Net Operating Cash Flow            | -648187 |  -648187 |                   0 |   -648178 |                    9 | OK
+ Debt Issued                        | 8743948 |  8743948 |                   0 |   8743948 |                    0 | OK
+ Debt Repaid                        | 8202478 |  8202478 |                   0 |   8202475 |                   -3 | OK
+ Net Borrowing                      |  541470 |   541470 |                   0 |    541473 |                    3 | OK
+ Closing Cash, December 24, 2026    |  877329 |   877329 |                   0 |    877329 |                    0 | OK
+(8 rows)
+

@@ -1,0 +1,36 @@
+date,event,month_due,line_affected
+2027-01-04,Federal Retirement Payments,2027-01,Payroll and Employee Benefits
+2027-01-04,Medicare Plan Payments,2027-01,Medicare
+2027-01-13,Social Security Second Wednesday,2027-01,Social Security and SSI
+2027-01-15,Estimated Individual Tax Due,2027-01,Individual Taxes Not Withheld
+2027-01-15,Interest Due on the 15th,2027-01,Interest on Treasury Securities
+2027-01-15,Military Pay Due on the 15th,2027-01,Payroll and Employee Benefits
+2027-01-20,Social Security Third Wednesday,2027-01,Social Security and SSI
+2027-01-25,Expected Start of Tax Filing Season,2027-01,Tax Refunds
+2027-01-27,Social Security Fourth Wednesday,2027-01,Social Security and SSI
+2027-02-01,Benefits Due on the 1st,2027-02,Veterans Programs
+2027-02-01,Federal Retirement Payments,2027-02,Payroll and Employee Benefits
+2027-02-01,Interest Due at Month End,2027-01,Interest on Treasury Securities
+2027-02-01,Medicare Plan Payments,2027-02,Medicare
+2027-02-03,Social Security Due on the 3rd,2027-02,Social Security and SSI
+2027-02-10,Social Security Second Wednesday,2027-02,Social Security and SSI
+2027-02-12,Military Pay Due on the 15th,2027-02,Payroll and Employee Benefits
+2027-02-16,Interest Due on the 15th,2027-02,Interest on Treasury Securities
+2027-02-17,Social Security Third Wednesday,2027-02,Social Security and SSI
+2027-02-24,Social Security Fourth Wednesday,2027-02,Social Security and SSI
+2027-03-01,Benefits Due on the 1st,2027-03,Veterans Programs
+2027-03-01,Federal Retirement Payments,2027-03,Payroll and Employee Benefits
+2027-03-01,Interest Due at Month End,2027-02,Interest on Treasury Securities
+2027-03-01,Medicare Plan Payments,2027-03,Medicare
+2027-03-03,Social Security Due on the 3rd,2027-03,Social Security and SSI
+2027-03-10,Social Security Second Wednesday,2027-03,Social Security and SSI
+2027-03-15,Corporate Tax Due,2027-03,Corporate Income Taxes
+2027-03-15,Interest Due on the 15th,2027-03,Interest on Treasury Securities
+2027-03-15,Military Pay Due on the 15th,2027-03,Payroll and Employee Benefits
+2027-03-17,Social Security Third Wednesday,2027-03,Social Security and SSI
+2027-03-24,Social Security Fourth Wednesday,2027-03,Social Security and SSI
+2027-03-31,Interest Due at Month End,2027-03,Interest on Treasury Securities
+2027-04-01,Benefits Due on the 1st,2027-04,Veterans Programs
+2027-04-01,Federal Retirement Payments,2027-04,Payroll and Employee Benefits
+2027-04-01,Medicare Plan Payments,2027-04,Medicare
+2027-04-02,Social Security Due on the 3rd,2027-04,Social Security and SSI

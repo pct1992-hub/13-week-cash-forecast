@@ -1,0 +1,9 @@
+# The compressed copies of the raw data are kept. Unzip them to get these files.
+data/raw/**/*.csv
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.env
+.DS_Store
+~$*

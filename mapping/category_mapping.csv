@@ -1,0 +1,415 @@
+transaction_type,category,detail,line_name,hard_to_place,note,first_seen,last_seen,total_millions
+Deposits,Agriculture Loan Repayments (misc),,Other Receipts,No,,2005-10-03,2020-11-13,129343
+Deposits,Air Transport Security Fees,,Other Receipts,No,,2008-10-01,2020-05-08,36687
+Deposits,Cash FTD's Received (Table IV),,Split: Federal Tax Deposits,No,,2012-10-01,2023-02-13,31008836
+Deposits,Change in Balance of Uncollected Funds,,Other Receipts,No,,2005-10-03,2022-04-15,70
+Deposits,Commodity Credit Corporation programs,,Other Receipts,No,,2005-10-03,2020-11-13,130621
+Deposits,Commodity Futures Trading Comm (CFTC),,Other Receipts,No,,2021-05-17,2022-09-30,660
+Deposits,Customs and Certain Excise Taxes,,Customs and Excise Taxes,Yes,"Combines customs with some excise taxes, so the two cannot be separated before November 2025.",2005-10-03,2020-05-08,656730
+Deposits,"DHS - Customs Duties, Taxes, and Fees",,Customs and Excise Taxes,No,,2025-11-10,2026-12-24,376185
+Deposits,DHS - Customs and Certain Excise Taxes,,Customs and Excise Taxes,Yes,"Combines customs with some excise taxes, so the two cannot be separated before November 2025.",2020-05-11,2025-11-07,692144
+Deposits,DHS - Fed Emergency Mgmt Agency (FEMA),,Other Receipts,No,,2020-05-11,2026-12-24,23940
+Deposits,DHS - Seized Assets,,Other Receipts,No,,2022-10-03,2026-12-24,4573
+Deposits,DHS - Transportation Security Admn (TSA),,Other Receipts,No,,2020-05-11,2026-12-24,27127
+Deposits,DOI - Fish and Wildlife and Parks,,Other Receipts,No,,2021-01-11,2026-12-24,4878
+Deposits,DOI - Gas and Oil Lease Sales Proceeds,,Other Receipts,No,,2021-01-11,2026-12-24,99022
+Deposits,DOI - Land and Minerals Management,,Other Receipts,No,,2021-01-11,2026-12-24,12159
+Deposits,DOI - Water and Science,,Other Receipts,No,,2021-01-11,2026-12-24,5101
+Deposits,DOL - Pension Benefit Guaranty Corp.,,Other Receipts,No,,2020-09-21,2026-12-24,71373
+Deposits,Deposits by States,Supplemental Security Income,Other Receipts,No,,2005-10-03,2021-07-16,64607
+Deposits,Deposits by States,Unemployment,Other Receipts,No,,2005-10-03,2020-09-18,615082
+Deposits,Dept of Agriculture (USDA) - misc,,Other Receipts,No,,2020-11-16,2026-12-24,22476
+Deposits,Dept of Commerce (DOC),,Other Receipts,No,,2019-11-12,2026-12-24,35981
+Deposits,Dept of Defense (DoD),,Other Receipts,No,,2023-10-02,2024-09-30,16450
+Deposits,Dept of Defense (DoD) - misc,,Other Receipts,No,,2024-10-01,2026-12-24,45789
+Deposits,Dept of Education (ED),,Other Receipts,No,,2019-11-12,2026-12-24,345862
+Deposits,Dept of Energy (DOE),,Other Receipts,No,,2019-11-12,2026-12-24,88444
+Deposits,Dept of Health & Human Serv (HHS) - Misc,,Other Receipts,No,,2020-03-09,2023-02-13,29894
+Deposits,Dept of Health & Human Serv (HHS) - misc,,Other Receipts,No,,2023-02-14,2026-12-24,29271
+Deposits,Dept of Homeland Security (DHS) - misc,,Other Receipts,No,,2020-05-11,2026-12-24,46382
+Deposits,Dept of Housing & Urban Dev (HUD) - misc,,Other Receipts,No,,2022-05-16,2026-12-24,25188
+Deposits,Dept of Interior (DOI) - misc,,Other Receipts,No,,2021-01-11,2026-12-24,9372
+Deposits,Dept of Justice (DOJ),,Other Receipts,No,,2022-05-16,2026-12-24,57218
+Deposits,Dept of Labor (DOL) - misc,,Other Receipts,No,,2020-09-21,2026-12-24,3785
+Deposits,Dept of State (DOS),,Other Receipts,No,,2022-05-16,2026-12-24,34682
+Deposits,Dept of Transportation (DOT),,Other Receipts,No,,2020-07-13,2026-12-24,18871
+Deposits,Dept of Treasury (TREAS) - misc,,Other Receipts,No,,2022-03-14,2026-12-24,19256
+Deposits,Dept of Veterans Affairs (VA),,Other Receipts,No,,2020-01-13,2026-12-24,63755
+Deposits,District of Columbia,,Other Receipts,No,,2020-09-21,2026-12-24,2302
+Deposits,DoD - Health,,Other Receipts,No,,2024-10-01,2026-12-24,6817
+Deposits,Education Department programs,,Other Receipts,No,,2005-10-03,2019-11-08,571470
+Deposits,Energy Department programs,,Other Receipts,No,,2005-10-03,2019-11-08,113729
+Deposits,Environmental Protection Agency (EPA),,Other Receipts,No,,2020-05-11,2026-12-24,3058
+Deposits,Estate and Gift Taxes,,Other Receipts,No,,2005-10-03,2023-02-13,361602
+Deposits,Export-Import Bank,,Other Receipts,No,,2021-01-11,2026-12-24,12569
+Deposits,FCC - Universal Service Fund,,Other Receipts,No,,2020-07-13,2026-12-24,53923
+Deposits,FTD's Received (Table IV),,Split: Federal Tax Deposits,No,,2005-10-03,2012-09-28,14320840
+Deposits,Farm Credit System Insurance Cor (FCSIC),,Other Receipts,No,,2021-05-17,2022-09-30,569
+Deposits,Federal Communications Commission (FCC),,Other Receipts,No,,2020-07-13,2026-12-24,125086
+Deposits,Federal Deposit Insurance Corp (FDIC),,Other Receipts,No,,2020-09-21,2026-12-24,191235
+Deposits,Federal Reserve Earnings,,Other Receipts,No,,2005-10-03,2026-12-24,1273758
+Deposits,Federal Retirement Thrift Savings Plan,,Other Receipts,Yes,Flows both ways: about 106 billion dollars in and 101 billion out in the last 12 months.,2022-05-16,2026-12-24,312564
+Deposits,Federal Trade Commission (FTC),,Other Receipts,No,,2021-05-17,2026-12-24,5642
+Deposits,"Foreign Deposits, Military Sales",,Other Receipts,No,,2005-10-03,2016-09-30,238090
+Deposits,Foreign Military Sales Program,,Other Receipts,No,,2016-10-03,2023-09-29,252373
+Deposits,GSE MBS Purchase Program Income,,Other Receipts,No,,2011-04-13,2012-09-28,145158
+Deposits,General Services Administration (GSA),,Other Receipts,No,,2019-11-12,2026-12-24,14171
+Deposits,HHS - Marketplace Receipts,,Other Receipts,No,,2020-03-09,2026-12-24,39662
+Deposits,HHS - Medicare Premiums,,Other Receipts,Yes,Premiums offset Medicare cost. Kept as a receipt because the cash comes in.,2020-03-09,2026-12-24,370311
+Deposits,HUD - Federal Housing Admin (FHA),,Other Receipts,No,,2022-05-16,2026-12-24,105093
+Deposits,Housing and Urban Development programs,,Other Receipts,No,,2005-10-03,2022-05-13,64708
+Deposits,IAP - Agency for Int'l Development (AID),,Other Receipts,No,,2022-10-03,2025-09-30,317
+Deposits,IAP - Foreign Military Sales,,Other Receipts,Yes,Foreign governments pre-fund purchases. The matching payments are in Other Payments.,2023-10-02,2026-12-24,162835
+Deposits,IAP - US Int'l Devlop Finance Corp (DFC),,Other Receipts,No,,2022-10-03,2026-12-24,9985
+Deposits,Independent Agencies - misc,,Other Receipts,No,,2021-05-17,2026-12-24,22739
+Deposits,"Individual Income and Employment Taxes, Not Withheld",,Individual Taxes Not Withheld,No,,2005-10-03,2023-02-13,7806783
+Deposits,Int'l Assistance Programs (IAP) - misc,,Other Receipts,No,,2022-10-03,2026-12-24,197
+Deposits,Interest recd from T&L Depositaries,,Other Receipts,No,,2005-10-03,2012-09-28,2727
+Deposits,Interest recd from cash investments,,Other Receipts,No,,2012-10-01,2021-07-16,0
+Deposits,International Monetary Fund (IMF),,Other Receipts,No,,2022-03-14,2026-12-24,29369
+Deposits,Judicial Branch - Courts,,Other Receipts,No,,2021-03-15,2026-12-24,17262
+Deposits,Justice Department programs,,Other Receipts,No,,2005-10-03,2022-05-13,183526
+Deposits,Legislative Branch - Library of Congress,,Other Receipts,No,,2021-03-15,2026-12-24,1336
+Deposits,Legislative Branch - misc,,Other Receipts,No,,2021-03-15,2026-12-24,139
+Deposits,National Credit Union Admin (NCUA),,Other Receipts,No,,2020-11-16,2026-12-24,11958
+Deposits,National Science Foundation (NSF),,Other Receipts,No,,2020-05-11,2026-12-24,363
+Deposits,OPM - Federal Employee Insurance Receipt,,Other Receipts,No,,2022-05-16,2026-12-24,17273
+Deposits,Office of Personnel Mgmt (OPM) - misc,,Other Receipts,No,,2022-05-16,2026-12-24,0
+Deposits,Other Deposits,Agency for Internat'l Development,Other Receipts,No,,2006-01-03,2022-04-20,5133
+Deposits,Other Deposits,Air Transport Security Fees,Other Receipts,No,,2005-10-03,2008-09-30,7112
+Deposits,Other Deposits,Animal Plant Health Inspection svcs,Other Receipts,No,,2007-05-01,2020-04-30,2714
+Deposits,Other Deposits,Asset Sale:U.S. Enrichment Corp.,Other Receipts,No,,2005-10-03,2007-08-15,207
+Deposits,Other Deposits,Commodity Futures Trading Commission,Other Receipts,No,,2007-11-23,2020-10-09,6797
+Deposits,Other Deposits,Comptroller of the Currency-Assessment,Other Receipts,No,,2006-03-31,2021-09-30,19506
+Deposits,Other Deposits,Corps of Engineers,Other Receipts,No,,2005-12-08,2023-07-12,5725
+Deposits,Other Deposits,DHS - Immigration & Customs Enforcement,Other Receipts,No,,2015-04-28,2016-04-26,109
+Deposits,Other Deposits,Defense Energy Supply Center,Other Receipts,No,,2006-02-02,2006-02-22,160
+Deposits,Other Deposits,Defense Finance & Accounting Service,Other Receipts,No,,2005-10-04,2023-09-05,35624
+Deposits,Other Deposits,Deposit Insurance Fund,Other Receipts,No,,2008-10-28,2020-08-27,211046
+Deposits,Other Deposits,Dept of Transportation (DOT),Other Receipts,No,,2018-12-11,2020-07-01,6001
+Deposits,Other Deposits,Emergency Prep & Response (DHS),Other Receipts,No,,2006-02-14,2018-08-03,2055
+Deposits,Other Deposits,Environmental Protection Agency,Other Receipts,No,,2006-03-21,2015-05-26,808
+Deposits,Other Deposits,Export-Import Bank,Other Receipts,No,,2008-10-15,2020-12-21,18345
+Deposits,Other Deposits,FCC - Universal Service Fund,Other Receipts,No,,2018-04-26,2020-07-07,22324
+Deposits,Other Deposits,FSA Tobacco Assessments,Other Receipts,No,,2005-12-30,2014-09-30,6961
+Deposits,Other Deposits,FSLIC Resolution Fund,Other Receipts,No,,2010-08-18,2010-08-18,86
+Deposits,Other Deposits,Farm Credit System Ins. Corp.,Other Receipts,No,,2007-01-31,2021-01-29,2745
+Deposits,Other Deposits,Fed. Crop Ins. Corp. Fund Premiums,Other Receipts,No,,2005-10-31,2020-10-30,38449
+Deposits,Other Deposits,Federal Communications Commission,Other Receipts,No,,2006-09-18,2020-06-19,94890
+Deposits,Other Deposits,Federal Employees Insurance Receipt,Other Receipts,No,,2006-08-30,2022-05-13,12717
+Deposits,Other Deposits,Federal Finance Bank,Other Receipts,No,,2008-12-23,2022-01-18,34049
+Deposits,Other Deposits,Federal Housing Admin: Note Sales,Other Receipts,No,,2005-10-06,2022-05-12,202696
+Deposits,Other Deposits,Federal Trade Commission,Other Receipts,No,,2008-05-08,2020-04-27,1679
+Deposits,Other Deposits,GSA,Other Receipts,No,,2006-03-31,2006-03-31,93
+Deposits,Other Deposits,GSE Dividends,Other Receipts,No,,2008-12-31,2019-06-28,303110
+Deposits,Other Deposits,Gas and Oil Lease Sales Proceeds,Other Receipts,No,,2005-11-29,2020-12-31,31406
+Deposits,Other Deposits,IRS Other Deposits,Other Receipts,No,,2014-11-24,2014-11-24,667
+Deposits,Other Deposits,Interior,Other Receipts,No,,2009-01-12,2021-01-08,5613
+Deposits,Other Deposits,Interior: Bureau of Land Management,Other Receipts,No,,2005-11-17,2018-09-20,2544
+Deposits,Other Deposits,Interior: Bureau of Reclamation,Other Receipts,No,,2008-04-04,2020-10-29,695
+Deposits,Other Deposits,Interior: Office of Surface Mining,Other Receipts,No,,2008-10-30,2012-10-30,642
+Deposits,Other Deposits,International Monetary Fund,Other Receipts,No,,2008-10-23,2022-03-11,76664
+Deposits,Other Deposits,Interntl Security Assistance (DSCA),Other Receipts,No,,2005-12-16,2015-12-16,2369
+Deposits,Other Deposits,Lend Lease Receipts,Other Receipts,No,,2005-12-30,2006-12-29,470
+Deposits,Other Deposits,Library of Congress,Other Receipts,No,,2007-08-29,2021-02-26,1074
+Deposits,Other Deposits,Maritime Administration,Other Receipts,No,,2006-04-27,2018-10-30,1608
+Deposits,Other Deposits,Marketplace Receipts,Other Receipts,No,,2015-11-09,2019-09-23,13353
+Deposits,Other Deposits,Medicare Premiums,Other Receipts,No,,2008-02-21,2020-03-05,325622
+Deposits,Other Deposits,Minerals Management Svc/Collections,Other Receipts,No,,2005-10-20,2018-04-30,106913
+Deposits,Other Deposits,National Credit Union Administration,Other Receipts,No,,2005-10-18,2020-10-16,33838
+Deposits,Other Deposits,Natl Railroad Retirement Inv Trust,Other Receipts,No,,2005-11-01,2021-03-01,25826
+Deposits,Other Deposits,Natl Railroad Retirement Inv Trust/r,Other Receipts,No,,2006-03-31,2006-03-31,73
+Deposits,Other Deposits,Ofc of Thrift Supervision (Assessments),Other Receipts,No,,2006-01-31,2011-01-31,1227
+Deposits,Other Deposits,Overseas Private Investment Co.,Other Receipts,No,,2008-12-15,2022-08-18,1864
+Deposits,Other Deposits,Pension Benefit Guaranty Corp.,Other Receipts,No,,2005-10-14,2020-08-28,87271
+Deposits,Other Deposits,Prem-ESF Money Mkt Guar Facility,Other Receipts,No,,2008-09-29,2009-11-23,2371
+Deposits,Other Deposits,Prepayment of Treasury Securities,Other Receipts,No,,2008-10-02,2010-09-30,22169
+Deposits,Other Deposits,Prepayment of Treasury Securities (net),Other Receipts,No,,2006-08-31,2011-10-14,-214
+Deposits,Other Deposits,Railroad Unemployment Ins.,Other Receipts,No,,2005-10-20,2021-03-03,1407
+Deposits,Other Deposits,SEC:Stock Exchange Fees,Other Receipts,No,,2005-12-29,2019-03-15,17120
+Deposits,Other Deposits,Securities and Exchange Commission,Other Receipts,No,,2005-10-13,2020-07-09,13019
+Deposits,Other Deposits,Seized Assets,Other Receipts,No,,2014-07-28,2021-06-14,7235
+Deposits,Other Deposits,Small Business Admin. Loan Sales,Other Receipts,No,,2006-07-18,2018-08-21,1951
+Deposits,Other Deposits,State Department,Other Receipts,No,,2007-06-08,2021-03-11,3739
+Deposits,Other Deposits,TARP,Other Receipts,No,,2008-12-01,2022-03-01,442778
+Deposits,Other Deposits,Thrift Savings Plan Transfer,Other Receipts,No,,2005-10-14,2022-05-13,557178
+Deposits,Other Deposits,U.S. Enrichment Corp.,Other Receipts,No,,2007-07-16,2007-07-16,51
+Deposits,Other Deposits,USDA: Forest Service,Other Receipts,No,,2011-11-18,2020-08-07,306
+Deposits,Other Deposits,Veterans Assets Sales,Other Receipts,No,,2008-04-24,2019-11-15,1609
+Deposits,Postal Service,,Other Receipts,No,,2005-10-03,2023-09-29,1673866
+Deposits,Public Debt Cash Issues (Table III-B),,Debt Issued,No,,2005-10-03,2022-09-09,167408322
+Deposits,Public Debt Cash Issues (Table IIIB),,Debt Issued,No,,2022-09-12,2026-12-24,123040879
+Deposits,RRB - Natl Railroad Retirement Inv Trust,,Other Receipts,No,,2021-03-15,2026-12-24,8308
+Deposits,RRB - Unemployment Insurance,,Other Receipts,No,,2021-03-15,2026-12-24,1190
+Deposits,SSA - Supplemental Security Income,,Other Receipts,No,,2021-07-19,2026-12-24,18568
+Deposits,Securities and Exchange Commission (SEC),,Other Receipts,No,,2020-07-13,2026-12-24,31843
+Deposits,Small Business Administration (SBA),,Other Receipts,No,,2020-05-11,2026-12-24,131217
+Deposits,Social Security Admin (SSA) - misc,,Other Receipts,No,,2021-07-19,2026-12-24,5613
+Deposits,State Unemployment Insurance Deposits,,Other Receipts,No,,2020-09-21,2026-12-24,299850
+Deposits,Sub-Total Deposits,,Excluded: Total Row,No,,2022-04-18,2023-09-29,8028886
+Deposits,TREAS - Bureau of Engraving and Printing,,Other Receipts,No,,2022-10-03,2026-12-24,4649
+Deposits,TREAS - Comptroller of the Currency,,Other Receipts,No,,2022-03-14,2026-12-24,7992
+Deposits,TREAS - Federal Financing Bank,,Other Receipts,No,,2022-03-14,2026-12-24,13602
+Deposits,TREAS - GSE Proceeds,,Other Receipts,No,,2022-03-14,2026-12-24,30253
+Deposits,TREAS - Troubled Asset Relief Pro (TARP),,Other Receipts,No,,2022-03-14,2022-09-30,43
+Deposits,TREAS - United States Mint,,Other Receipts,No,,2022-03-14,2026-12-24,26509
+Deposits,Taxes - Corporate Income,,Corporate Income Taxes,No,,2023-02-14,2026-12-24,1857967
+Deposits,Taxes - Estate and Gift,,Other Receipts,No,,2023-02-14,2026-12-24,94402
+Deposits,Taxes - Federal Unemployment (FUTA),,Withheld Income and Payroll Taxes,No,,2023-02-14,2026-12-24,31450
+Deposits,"Taxes - IRS Collected Estate, Gift, misc",,Other Receipts,Yes,"Mixes estate, gift, and other taxes. Placed in Other Receipts.",2023-02-14,2026-12-24,42661
+Deposits,Taxes - Miscellaneous Excise,,Customs and Excise Taxes,No,,2023-02-14,2026-12-24,383614
+Deposits,Taxes - Non Withheld Ind/SECA Electronic,,Individual Taxes Not Withheld,No,,2023-02-14,2026-12-24,2567604
+Deposits,Taxes - Non Withheld Ind/SECA Other,,Individual Taxes Not Withheld,No,,2023-02-14,2026-12-24,1661665
+Deposits,Taxes - Railroad Retirement,,Withheld Income and Payroll Taxes,No,,2023-02-14,2026-12-24,27350
+Deposits,Taxes - Withheld Individual/FICA,,Withheld Income and Payroll Taxes,No,,2023-02-14,2026-12-24,12976715
+Deposits,Thrift Savings Plan Transfer,,Other Receipts,No,,2020-05-22,2020-05-22,212
+Deposits,Transfers from Depositaries,,Excluded: Transfer Between Treasury Accounts,No,,2005-10-03,2022-04-15,14160398
+Deposits,Transfers from Federal Reserve Account (Table V),,Excluded: Transfer Between Treasury Accounts,No,,2005-10-03,2021-09-30,4648193
+Deposits,Transfers from TGA (Table V),,Excluded: Transfer Between Treasury Accounts,No,,2021-10-01,2022-04-15,0
+Deposits,US Army Corps of Engineers,,Other Receipts,No,,2023-10-02,2026-12-24,5367
+Deposits,USDA - Commodity Credit Corporation,,Other Receipts,No,,2020-11-16,2026-12-24,54642
+Deposits,USDA - Federal Crop Insurance Corp Fund,,Other Receipts,No,,2020-11-16,2026-12-24,22942
+Deposits,USDA - Loan Repayments,,Other Receipts,No,,2020-11-16,2025-09-30,41659
+Deposits,USDA - Other Farm Service,,Other Receipts,No,,2020-11-16,2021-09-30,0
+Deposits,USDA - Rural Services,,Other Receipts,No,,2025-10-01,2026-12-24,11700
+Deposits,Unclassified - Deposits,,Other Receipts,Yes,Small compared with unclassified payments. Placed in Other Receipts.,2020-08-10,2026-12-24,74733
+Deposits,United States Postal Service (USPS),,Other Receipts,Yes,"Postal revenue, not a tax. Payments are in Other Payments.",2023-10-02,2026-12-24,317246
+Deposits,null,,Excluded: Total Row,No,,2022-04-18,2026-12-24,157607644
+Withdrawals,Air Carrier Worker Support,,Other Payments,No,,2020-04-14,2021-01-12,27434
+Withdrawals,Airline Worker Support Extension,,Other Payments,No,,2021-01-13,2022-09-30,28665
+Withdrawals,Commodity Credit Corporation programs,,Other Payments,No,,2005-10-03,2020-11-13,308295
+Withdrawals,Commodity Futures Trading Comm (CFTC),,Other Payments,No,,2021-05-17,2022-09-30,308
+Withdrawals,Coronavirus Relief Fund,,Other Payments,No,,2020-04-15,2023-09-29,507557
+Withdrawals,Coronavirus Relief Fund Title V,,Other Payments,No,,2020-04-13,2020-04-14,0
+Withdrawals,Corporation for Public Broadcasting,,Other Payments,No,,2021-05-17,2025-09-30,2192
+Withdrawals,DHS - Customs & Border Protection (CBP),,Customs Refunds,Yes,Mostly tariff refunds since May 2026. Under 2 billion dollars in most months before that.,2020-05-11,2026-12-24,226655
+Withdrawals,DHS - Fed Emergency Mgmt Agency (FEMA),,Other Payments,No,,2020-05-11,2026-12-24,239085
+Withdrawals,DHS - Transportation Security Admn (TSA),,Other Payments,No,,2020-05-11,2026-12-24,16714
+Withdrawals,DOI - Fish and Wildlife and Parks,,Other Payments,No,,2021-01-11,2026-12-24,30240
+Withdrawals,DOI - Land and Minerals Management,,Other Payments,No,,2021-01-11,2026-12-24,16610
+Withdrawals,DOI - Water and Science,,Other Payments,No,,2021-01-11,2026-12-24,18183
+Withdrawals,DOL - Pension Benefit Guaranty Corp.,,Other Payments,No,,2020-09-21,2026-12-24,121552
+Withdrawals,DOL - Unemployment Benefits,,Other Payments,No,,2020-09-21,2026-12-24,591095
+Withdrawals,DOT - Federal Aviation Administration,,Other Payments,No,,2020-07-13,2026-12-24,93916
+Withdrawals,DOT - Federal Highway Administration,,Other Payments,No,,2020-07-13,2026-12-24,393950
+Withdrawals,DOT - Federal Railroad Administration,,Other Payments,No,,2020-07-13,2026-12-24,32821
+Withdrawals,DOT - Federal Transit Administration,,Other Payments,No,,2020-07-13,2026-12-24,165886
+Withdrawals,DOT - Office of the Secretary,,Other Payments,No,,2020-07-13,2021-09-30,1107
+Withdrawals,Defense Vendor Payments (EFT),,Defense Vendor Payments,No,,2005-10-03,2023-09-29,6225566
+Withdrawals,Dept of Agriculture (USDA) - misc,,Other Payments,No,,2020-11-16,2026-12-24,161976
+Withdrawals,Dept of Commerce (DOC),,Other Payments,No,,2019-11-12,2026-12-24,82930
+Withdrawals,Dept of Defense (DoD) - misc,,Defense Vendor Payments,Yes,Replaced Defense Vendor Payments in October 2023 and appears broader than vendor payments.,2023-10-02,2026-12-24,1588742
+Withdrawals,Dept of Education (ED),,Other Payments,No,,2019-11-12,2026-12-24,1595212
+Withdrawals,Dept of Energy (DOE),,Other Payments,No,,2019-11-12,2026-12-24,381045
+Withdrawals,Dept of Health & Human Serv (HHS) - Misc,,Medicaid and Other HHS Programs,No,,2020-03-09,2023-02-13,38247
+Withdrawals,Dept of Health & Human Serv (HHS) - misc,,Medicaid and Other HHS Programs,No,,2023-02-14,2026-12-24,34368
+Withdrawals,Dept of Homeland Security (DHS) - misc,,Other Payments,No,,2020-05-11,2026-12-24,120425
+Withdrawals,Dept of Housing & Urban Dev (HUD) - misc,,Other Payments,No,,2022-05-16,2026-12-24,377814
+Withdrawals,Dept of Interior (DOI) - misc,,Other Payments,No,,2021-01-11,2026-12-24,106357
+Withdrawals,Dept of Justice (DOJ),,Other Payments,No,,2022-05-16,2026-12-24,113292
+Withdrawals,Dept of Labor (DOL) - misc,,Other Payments,No,,2020-09-21,2026-12-24,113456
+Withdrawals,Dept of State (DOS),,Other Payments,No,,2022-05-16,2026-12-24,119442
+Withdrawals,Dept of Transportation (DOT) - Misc,,Other Payments,No,,2020-07-13,2023-02-13,9149
+Withdrawals,Dept of Transportation (DOT) - misc,,Other Payments,No,,2023-02-14,2026-12-24,21086
+Withdrawals,Dept of Treasury (TREAS) - misc,,Other Payments,No,,2022-03-14,2026-12-24,39531
+Withdrawals,Dept of Veterans Affairs (VA),,Veterans Programs,No,,2020-01-13,2026-12-24,618313
+Withdrawals,District of Columbia,,Other Payments,No,,2020-09-21,2026-12-24,2691
+Withdrawals,DoD - Health,,Defense Vendor Payments,Yes,Split out of Defense in October 2024. Kept with Defense so the history stays comparable.,2024-10-01,2026-12-24,70146
+Withdrawals,DoD - Military Active Duty Pay,,Payroll and Employee Benefits,No,,2023-10-02,2026-12-24,344086
+Withdrawals,DoD - Military Retirement,,Payroll and Employee Benefits,No,,2023-10-02,2026-12-24,227705
+Withdrawals,ESF - Economic Recovery Programs,,Other Payments,No,,2020-04-13,2026-12-24,7120
+Withdrawals,Education Department programs,,Other Payments,No,,2005-10-03,2019-11-08,2547217
+Withdrawals,Emergency Capital Investment Program,,Other Payments,No,,2021-01-13,2022-09-30,8381
+Withdrawals,Emergency Rental Assistance,,Other Payments,No,,2021-01-13,2023-09-29,45110
+Withdrawals,Energy Department programs,,Other Payments,No,,2005-10-03,2019-11-08,478656
+Withdrawals,Environmental Protection Agency (EPA),,Other Payments,No,,2020-05-11,2026-12-24,94436
+Withdrawals,Export-Import Bank,,Other Payments,No,,2021-01-11,2026-12-24,5331
+Withdrawals,FCC - Universal Service Fund,,Other Payments,No,,2020-07-13,2026-12-24,55012
+Withdrawals,Farm Credit System Insurance Cor (FCSIC),,Other Payments,No,,2021-05-17,2022-09-30,0
+Withdrawals,Fed. Highway Administration programs,,Other Payments,No,,2005-10-03,2020-07-10,626144
+Withdrawals,Federal Communications Commission (FCC),,Other Payments,No,,2020-07-13,2026-12-24,35673
+Withdrawals,Federal Deposit Insurance Corp (FDIC),,Other Payments,No,,2020-09-21,2026-12-24,166101
+Withdrawals,Federal Employees Insurance Payments,,Payroll and Employee Benefits,Yes,"Employee health insurance. Placed with payroll and benefits, though it is paid to insurers.",2005-10-03,2022-05-13,1191924
+Withdrawals,Federal Retirement Thrift Savings Plan,,Other Payments,Yes,Flows both ways: about 106 billion dollars in and 101 billion out in the last 12 months.,2022-05-16,2026-12-24,354585
+Withdrawals,Federal Salaries (EFT),,Payroll and Employee Benefits,No,,2005-10-03,2026-12-24,4045183
+Withdrawals,Federal Trade Commission (FTC),,Other Payments,No,,2021-05-17,2026-12-24,1984
+Withdrawals,Food Stamps,,Other Payments,No,,2005-10-03,2010-03-30,62390
+Withdrawals,Food and Nutrition Service (misc),,Other Payments,No,,2005-10-03,2020-11-13,837546
+Withdrawals,GSA Programs,,Other Payments,No,,2012-06-08,2012-06-19,138
+Withdrawals,GSA programs,,Other Payments,No,,2005-10-03,2019-11-08,271216
+Withdrawals,General Services Administration (GSA),,Other Payments,No,,2019-11-12,2026-12-24,230573
+Withdrawals,HHS - Centers for Disease Control (CDC),,Medicaid and Other HHS Programs,No,,2020-03-09,2026-12-24,111626
+Withdrawals,HHS - Federal Hospital Insr Trust Fund,,Medicare,No,,2020-03-09,2026-12-24,2712724
+Withdrawals,HHS - Federal Supple Med Insr Trust Fund,,Medicare,No,,2020-03-09,2026-12-24,3405730
+Withdrawals,HHS - Grants to States for Medicaid,,Medicaid and Other HHS Programs,No,,2020-03-09,2026-12-24,4166690
+Withdrawals,HHS - Health Resources & Services Admin,,Medicaid and Other HHS Programs,No,,2020-03-09,2026-12-24,274901
+Withdrawals,HHS - Indian Health Service,,Medicaid and Other HHS Programs,No,,2020-03-09,2026-12-24,60251
+Withdrawals,HHS - Marketplace Payments,,Medicaid and Other HHS Programs,No,,2020-03-09,2026-12-24,702230
+Withdrawals,HHS - Medicare Prescription Drugs,,Medicare,No,,2020-03-09,2026-12-24,910578
+Withdrawals,HHS - National Institutes of Health,,Medicaid and Other HHS Programs,No,,2020-03-09,2026-12-24,281318
+Withdrawals,HHS - Other Public Health Services,,Medicaid and Other HHS Programs,No,,2020-03-09,2026-12-24,67173
+Withdrawals,HHS - Othr Admin for Children & Families,,Medicaid and Other HHS Programs,No,,2020-03-09,2026-12-24,189839
+Withdrawals,HHS - Othr Cent Medicare & Medicaid Serv,,Medicaid and Other HHS Programs,Yes,Name covers both Medicare and Medicaid. Placed with Medicaid and other HHS.,2020-03-09,2026-12-24,284837
+Withdrawals,HHS - Payments to Children and Families,,Medicaid and Other HHS Programs,No,,2025-10-01,2026-12-24,35968
+Withdrawals,HHS - Payments to States,,Medicaid and Other HHS Programs,No,,2020-03-09,2025-09-30,196455
+Withdrawals,HHS - Temp Assistance for Needy Families,,Medicaid and Other HHS Programs,Yes,"Income support, not health. Placed with HHS because older data groups it there.",2020-03-09,2026-12-24,109268
+Withdrawals,HUD - Federal Housing Admin (FHA),,Other Payments,No,,2022-05-16,2026-12-24,75374
+Withdrawals,Health and Human Services Grants (misc),,Medicaid and Other HHS Programs,No,,2005-10-03,2020-03-06,1414421
+Withdrawals,Housing and Urban Development programs,,Other Payments,No,,2005-10-03,2022-05-13,1154126
+Withdrawals,IAP - Agency for Int'l Development (AID),,Other Payments,No,,2022-10-03,2025-09-30,84008
+Withdrawals,IAP - Foreign Military Sales,,Other Payments,Yes,Matches foreign military sales receipts. Could be placed with Defense instead.,2023-10-02,2026-12-24,106172
+Withdrawals,IAP - Multilateral Assistance,,Other Payments,No,,2022-10-03,2026-12-24,9231
+Withdrawals,IAP - US Int'l Devlop Finance Corp (DFC),,Other Payments,No,,2022-10-03,2026-12-24,12505
+Withdrawals,IRS - Advanced Child Tax Credit (EFT),,Tax Refunds,Yes,Advance tax credit paid July to December 2021. Kept with tax refunds.,2021-07-15,2022-09-30,78945
+Withdrawals,IRS - Economic Impact Payments (EFT),,Tax Refunds,Yes,Relief payments. Kept with tax refunds because the first round in 2020 was not reported separately.,2020-12-24,2022-09-30,444711
+Withdrawals,IRS Tax Refunds Business (EFT),,Tax Refunds,No,,2012-10-01,2023-02-13,275144
+Withdrawals,IRS Tax Refunds Individual (EFT),,Tax Refunds,No,,2012-10-01,2023-02-13,2979418
+Withdrawals,Independent Agencies - misc,,Other Payments,No,,2021-05-17,2026-12-24,34849
+Withdrawals,Int'l Assistance Programs (IAP) - misc,,Other Payments,No,,2022-10-03,2026-12-24,12062
+Withdrawals,Interest on Treasury Securities,,Interest on Treasury Securities,No,,2005-10-03,2026-12-24,6268730
+Withdrawals,International Monetary Fund (IMF),,Other Payments,No,,2022-03-14,2026-12-24,40180
+Withdrawals,Judicial Branch - Courts,,Other Payments,No,,2021-03-15,2026-12-24,16857
+Withdrawals,Justice Department programs,,Other Payments,No,,2005-10-03,2022-05-13,280508
+Withdrawals,Labor Dept. prgms (excl. unemployment),,Other Payments,No,,2005-10-03,2020-09-18,215015
+Withdrawals,Legislative Branch - Library of Congress,,Other Payments,No,,2021-03-15,2026-12-24,2787
+Withdrawals,Legislative Branch - misc,,Other Payments,No,,2021-03-15,2026-12-24,9841
+Withdrawals,Marketplace Payments,,Medicaid and Other HHS Programs,No,,2014-10-01,2020-03-06,252525
+Withdrawals,Medicaid,,Medicaid and Other HHS Programs,No,,2005-10-03,2020-03-06,4176665
+Withdrawals,Medicare,,Medicare,No,,2005-10-03,2014-09-30,4529225
+Withdrawals,Medicare Advantage - Part C&D Payments,,Medicare,No,,2014-10-01,2020-03-06,1657544
+Withdrawals,Medicare and Other CMS Payments,,Medicare,Yes,Mixes Medicare with other CMS programs from October 2014 to March 2020 and cannot be split. Placed in Medicare.,2014-10-01,2020-03-06,2200071
+Withdrawals,NASA,,Other Payments,No,,2020-01-13,2026-12-24,149864
+Withdrawals,NASA programs,,Other Payments,No,,2005-10-03,2020-01-10,237359
+Withdrawals,National Credit Union Admin (NCUA),,Other Payments,No,,2020-11-16,2026-12-24,5304
+Withdrawals,National Science Foundation (NSF),,Other Payments,No,,2020-05-11,2026-12-24,55163
+Withdrawals,OPM - Civil Serv Retirement & Disability,,Payroll and Employee Benefits,No,,2022-05-16,2026-12-24,392013
+Withdrawals,OPM - Federal Employee Insurance Payment,,Payroll and Employee Benefits,Yes,"Employee health insurance. Placed with payroll and benefits, though it is paid to insurers.",2022-05-16,2026-12-24,423907
+Withdrawals,Office of Personnel Mgmt (OPM) - misc,,Other Payments,No,,2022-05-16,2026-12-24,1727
+Withdrawals,Other Withdrawals,African Development Fund,Other Payments,No,,2006-08-23,2022-05-24,3624
+Withdrawals,Other Withdrawals,Agency for Internat'l Development,Other Payments,No,,2005-10-05,2022-09-30,159028
+Withdrawals,Other Withdrawals,Agriculture,Other Payments,No,,2008-10-03,2020-11-13,94764
+Withdrawals,Other Withdrawals,Agriculture Loan Payments (misc),Other Payments,No,,2005-10-04,2020-11-03,26672
+Withdrawals,Other Withdrawals,Asian Development Bank Payment,Other Payments,No,,2011-09-19,2017-03-28,1005
+Withdrawals,Other Withdrawals,Capital Purchase Program (TARP),Other Payments,No,,2008-10-28,2008-11-14,148561
+Withdrawals,Other Withdrawals,Centers for Disease Control,Medicaid and Other HHS Programs,No,,2006-02-08,2020-02-21,32233
+Withdrawals,Other Withdrawals,Civil Service Retirement (EFT),Payroll and Employee Benefits,No,,2005-10-03,2022-05-02,1009855
+Withdrawals,Other Withdrawals,Commerce Programs,Other Payments,No,,2008-03-24,2019-11-04,6417
+Withdrawals,Other Withdrawals,Customs and Borders Protection (DHS),Customs Refunds,Yes,"Shown only on days of 50 million dollars or more, so earlier history is incomplete.",2006-11-14,2020-04-28,7143
+Withdrawals,Other Withdrawals,Deposit Insurance Fund,Other Payments,No,,2008-10-14,2020-04-06,119076
+Withdrawals,Other Withdrawals,Deposit Insurance Fund (net),Other Payments,No,,2007-01-17,2008-09-30,20052
+Withdrawals,Other Withdrawals,District of Columbia,Other Payments,No,,2005-12-29,2020-02-20,634
+Withdrawals,Other Withdrawals,Emergency Prep & Response (DHS),Other Payments,No,,2005-10-03,2020-05-08,150317
+Withdrawals,Other Withdrawals,Environmental Protection Agency,Other Payments,No,,2006-01-31,2020-02-13,12698
+Withdrawals,Other Withdrawals,Export-Import Bank,Other Payments,No,,2008-12-23,2020-09-15,22479
+Withdrawals,Other Withdrawals,Export-Import Bank (net),Other Payments,No,,2005-10-17,2008-07-15,-3815
+Withdrawals,Other Withdrawals,FCC - Universal Service Fund,Other Payments,No,,2018-05-30,2020-06-29,13604
+Withdrawals,Other Withdrawals,FHA Debentures,Other Payments,No,,2006-01-03,2006-01-03,88
+Withdrawals,Other Withdrawals,FSLIC Resolution Fund,Other Payments,No,,2009-03-05,2015-12-21,885
+Withdrawals,Other Withdrawals,FSLIC Resolution Fund (net),Other Payments,No,,2005-12-09,2008-07-09,918
+Withdrawals,Other Withdrawals,FSLIC Resolution Funds (RTC net),Other Payments,No,,2008-01-10,2008-01-10,225
+Withdrawals,Other Withdrawals,Farm Credit Insurance Corp.,Other Payments,No,,2010-04-19,2020-03-18,650
+Withdrawals,Other Withdrawals,Federal Aviation Administration,Other Payments,No,,2005-10-17,2020-07-09,34869
+Withdrawals,Other Withdrawals,Federal Communications Commission,Other Payments,No,,2019-06-14,2019-12-13,173
+Withdrawals,Other Withdrawals,Federal Crop Ins. Corp.,Other Payments,No,,2006-02-24,2020-11-13,90192
+Withdrawals,Other Withdrawals,Federal Financing Bank,Other Payments,No,,2008-10-01,2022-03-11,77522
+Withdrawals,Other Withdrawals,Federal Financing Bank (net),Other Payments,No,,2005-10-07,2008-09-30,-1105
+Withdrawals,Other Withdrawals,Federal Railroad Admin.,Other Payments,No,,2005-10-25,2020-04-20,27868
+Withdrawals,Other Withdrawals,Federal Transit Admin.,Other Payments,No,,2005-10-05,2020-07-10,114986
+Withdrawals,Other Withdrawals,Foreign Military Sales Program,Other Payments,No,,2006-04-12,2023-09-13,11269
+Withdrawals,Other Withdrawals,GSE Investment,Other Payments,No,,2008-11-24,2018-03-30,191484
+Withdrawals,Other Withdrawals,GSE Obligations/HFA Initiative,Other Payments,No,,2009-12-23,2009-12-30,15309
+Withdrawals,Other Withdrawals,HHS Deposit Fund Transfers to States,Medicaid and Other HHS Programs,No,,2006-03-02,2019-05-10,22534
+Withdrawals,Other Withdrawals,HHS: Indian Health Service,Medicaid and Other HHS Programs,No,,2005-10-04,2020-02-11,28954
+Withdrawals,Other Withdrawals,HUD: Hurricane Relief,Other Payments,No,,2007-04-02,2008-11-03,2273
+Withdrawals,Other Withdrawals,IRS Tax Refunds Business (EFT),Tax Refunds,No,,2005-10-03,2012-09-27,253917
+Withdrawals,Other Withdrawals,IRS Tax Refunds Individual (EFT),Tax Refunds,No,,2005-10-07,2012-09-26,1458787
+Withdrawals,Other Withdrawals,Inter-American Development Bank,Other Payments,No,,2005-10-03,2015-02-06,744
+Withdrawals,Other Withdrawals,Interior,Other Payments,No,,2006-06-16,2020-12-23,99620
+Withdrawals,Other Withdrawals,Interior: Bureau of Land Mgmt.,Other Payments,No,,2005-10-25,2012-03-29,742
+Withdrawals,Other Withdrawals,Interior: Office of Surface Mining,Other Payments,No,,2005-11-23,2020-09-08,3764
+Withdrawals,Other Withdrawals,Interior: Office of Territories,Other Payments,No,,2007-06-15,2008-09-25,445
+Withdrawals,Other Withdrawals,International Monetary Fund,Other Payments,No,,2005-10-25,2022-02-24,91975
+Withdrawals,Other Withdrawals,Interntl Security Assistance (DSCA),Other Payments,No,,2005-11-29,2023-05-25,85753
+Withdrawals,Other Withdrawals,Library of Congress,Other Payments,No,,2005-10-07,2021-01-08,3675
+Withdrawals,Other Withdrawals,Maritime Administration,Other Payments,No,,2009-05-05,2020-04-16,1574
+Withdrawals,Other Withdrawals,Military Active Duty Pay (EFT),Payroll and Employee Benefits,No,,2005-10-14,2023-09-29,1436239
+Withdrawals,Other Withdrawals,Military Retirement (EFT),Payroll and Employee Benefits,No,,2005-10-03,2023-09-29,900878
+Withdrawals,Other Withdrawals,Minerals Management Service,Other Payments,No,,2005-12-30,2020-12-30,27723
+Withdrawals,Other Withdrawals,Minerals Mgmt. Svc/Pmts to States,Other Payments,No,,2005-10-28,2009-02-26,3891
+Withdrawals,Other Withdrawals,National Credit Union Administration,Other Payments,No,,2006-03-21,2020-11-13,25173
+Withdrawals,Other Withdrawals,National Highway Traffic Safety Admin,Other Payments,No,,2009-08-27,2011-09-30,4633
+Withdrawals,Other Withdrawals,Natl Railroad Retirement Inv Trust,Other Payments,No,,2008-02-13,2008-02-13,1
+Withdrawals,Other Withdrawals,Overseas Private Investment Co.,Other Payments,No,,2009-05-11,2022-08-08,5993
+Withdrawals,Other Withdrawals,Overseas Private Investment Co. (net),Other Payments,No,,2006-01-03,2007-05-21,90
+Withdrawals,Other Withdrawals,Pension Benefit Guaranty Corp.,Other Payments,No,,2005-10-31,2020-08-31,76965
+Withdrawals,Other Withdrawals,Pmt. to Corp. for Pub. Broadcasting,Other Payments,No,,2005-10-03,2021-04-02,7353
+Withdrawals,Other Withdrawals,Pmt. to Int'l Bk for Reconstruction,Other Payments,No,,2011-01-21,2022-09-23,5652
+Withdrawals,Other Withdrawals,Pmt. to Internat'l Development Assn.,Other Payments,No,,2006-01-03,2022-05-23,20173
+Withdrawals,Other Withdrawals,Pmt. to Resolution Funding Corp (RTC),Other Payments,No,,2007-10-10,2007-10-10,225
+Withdrawals,Other Withdrawals,Pmt. to Resolution Funding Corp (Treas),Other Payments,No,,2005-10-17,2022-01-18,36614
+Withdrawals,Other Withdrawals,Prepayment of Treasury Securities,Other Payments,No,,2008-10-02,2010-09-30,23152
+Withdrawals,Other Withdrawals,Presidential Election Campaign Fund,Other Payments,No,,2008-09-05,2008-09-05,84
+Withdrawals,Other Withdrawals,Puerto Rico-Refund of IRS Collections,Other Payments,No,,2007-01-10,2022-01-27,1333
+Withdrawals,Other Withdrawals,Railroad Retirement (EFT),Other Payments,No,,2005-10-03,2021-03-01,177816
+Withdrawals,Other Withdrawals,Securities and Exchange Commission,Other Payments,No,,2007-04-18,2019-09-23,4306
+Withdrawals,Other Withdrawals,Small Business Administration,Other Payments,No,,2005-11-09,2020-05-08,30743
+Withdrawals,Other Withdrawals,State Department,Other Payments,No,,2005-10-25,2022-05-13,117368
+Withdrawals,Other Withdrawals,Supple. Security Income Benefits (EFT),Social Security and SSI,No,,2005-11-01,2021-07-02,656324
+Withdrawals,Other Withdrawals,TARP,Other Payments,No,,2008-11-21,2022-02-25,294916
+Withdrawals,Other Withdrawals,Tennessee Valley Authority (net),Other Payments,No,,2005-10-03,2022-11-25,-1408
+Withdrawals,Other Withdrawals,Thrift Savings Plan Transfer,Other Payments,No,,2005-10-04,2022-05-13,608211
+Withdrawals,Other Withdrawals,Transfers to Depositaries,Excluded: Transfer Between Treasury Accounts,No,,2020-08-14,2020-08-14,0
+Withdrawals,Other Withdrawals,Transportation Security Admin. (DHS),Other Payments,No,,2005-10-04,2008-09-26,6637
+Withdrawals,Other Withdrawals,Treasury Department programs,Other Payments,No,,2009-09-04,2017-07-06,21196
+Withdrawals,Other Withdrawals,Treasury Dept: Claims Payments,Other Payments,No,,2005-12-06,2022-02-18,35421
+Withdrawals,Other Withdrawals,U.S. District Courts (net),Other Payments,No,,2005-10-20,2021-03-10,-35493
+Withdrawals,Other Withdrawals,USDA: Forest Service,Other Payments,No,,2005-10-13,2012-10-23,11381
+Withdrawals,Other Withdrawals,Unclassified,Unclassified Payments,No,,2005-10-03,2023-09-29,6161956
+Withdrawals,Other Withdrawals,Veterans Benefits (EFT),Veterans Programs,No,,2005-11-01,2020-01-07,801054
+Withdrawals,Postal Service Money Orders and Other,,Other Payments,No,,2005-10-03,2023-09-29,774027
+Withdrawals,Public Debt Cash Redemp. (Table III-B),,Debt Repaid,No,,2005-10-03,2022-09-09,148939385
+Withdrawals,Public Debt Cash Redemp. (Table IIIB),,Debt Repaid,No,,2022-09-12,2026-12-24,115748355
+Withdrawals,RRB - Benefit Payments,,Other Payments,No,,2021-03-15,2026-12-24,87557
+Withdrawals,Railroad Retirement Board (RRB) - misc,,Other Payments,No,,2021-03-15,2026-12-24,217
+Withdrawals,SSA - Benefits Payments,,Social Security and SSI,No,,2021-07-19,2026-12-24,7021303
+Withdrawals,SSA - Supplemental Security Income,,Social Security and SSI,No,,2021-07-19,2026-12-24,334173
+Withdrawals,Securities and Exchange Commission (SEC),,Other Payments,No,,2020-07-13,2026-12-24,9770
+Withdrawals,ShTransfersCtohFederalmReserve Account (Table V),,Excluded: Transfer Between Treasury Accounts,No,,2019-07-01,2019-07-01,0
+Withdrawals,Small Business Administration (SBA),,Other Payments,No,,2020-05-11,2026-12-24,1292733
+Withdrawals,Social Security Admin (SSA) - misc,,Social Security and SSI,No,,2021-07-19,2026-12-24,27045
+Withdrawals,Social Security Benefits (EFT),,Social Security and SSI,No,,2005-10-03,2021-07-16,11249763
+Withdrawals,Sub-Total Withdrawals,,Excluded: Total Row,No,,2022-04-18,2023-09-29,10085904
+Withdrawals,Supple. Nutrition Assist. Program (SNAP),,Other Payments,No,,2010-03-31,2020-11-13,461901
+Withdrawals,TREAS - Bureau of Engraving and Printing,,Other Payments,No,,2022-10-03,2026-12-24,2721
+Withdrawals,TREAS - Claims Judgments and Relief Acts,,Other Payments,No,,2022-03-14,2026-12-24,18536
+Withdrawals,TREAS - Comptroller of the Currency,,Other Payments,No,,2022-03-14,2026-12-24,1447
+Withdrawals,TREAS - Federal Financing Bank,,Other Payments,No,,2022-03-14,2026-12-24,156498
+Withdrawals,TREAS - IRS Refunds for Puerto Rico,,Other Payments,No,,2022-03-14,2026-12-24,4940
+Withdrawals,TREAS - Pmt to Resolution Funding Corp,,Other Payments,No,,2022-03-14,2026-12-24,4384
+Withdrawals,TREAS - Troubled Asset Relief Pro (TARP),,Other Payments,No,,2022-03-14,2022-09-30,208
+Withdrawals,TREAS - United States Mint,,Other Payments,No,,2022-03-14,2026-12-24,25057
+Withdrawals,Taxes - Business Tax Refunds (EFT),,Tax Refunds,No,,2023-02-14,2026-12-24,104040
+Withdrawals,Taxes - Individual Tax Refunds (EFT),,Tax Refunds,No,,2023-02-14,2026-12-24,1269237
+Withdrawals,Temporary Assistance for Needy Families (HHS),,Medicaid and Other HHS Programs,No,,2005-10-03,2020-03-06,246236
+Withdrawals,Transfers to Depositaries,,Excluded: Transfer Between Treasury Accounts,No,,2005-10-03,2022-04-15,4648193
+Withdrawals,Transfers to Federal Reserve Account (Table V),,Excluded: Transfer Between Treasury Accounts,No,,2005-10-03,2021-09-30,14160398
+Withdrawals,Transfers to TGA (Table V),,Excluded: Transfer Between Treasury Accounts,No,,2021-10-01,2022-04-15,0
+Withdrawals,Transportation Security Admin. (DHS),,Other Payments,No,,2008-10-01,2020-05-08,20497
+Withdrawals,Transportation Services,,Other Payments,No,,2021-01-13,2022-09-30,1978
+Withdrawals,US Army Corps of Engineers,,Other Payments,Yes,"Part of Defense, but mostly civil works. Placed in Other Payments.",2023-10-02,2026-12-24,97306
+Withdrawals,USDA - Child Nutrition,,Other Payments,No,,2020-11-16,2026-12-24,187629
+Withdrawals,USDA - Commodity Credit Corporation,,Other Payments,No,,2020-11-16,2026-12-24,78211
+Withdrawals,USDA - Federal Crop Insurance Corp Fund,,Other Payments,No,,2020-11-16,2026-12-24,100870
+Withdrawals,USDA - Loan Payments,,Other Payments,No,,2020-11-16,2025-09-30,55563
+Withdrawals,USDA - Other Farm Service,,Other Payments,No,,2020-11-16,2026-12-24,64039
+Withdrawals,USDA - Rural Services,,Other Payments,No,,2025-10-01,2026-12-24,17483
+Withdrawals,USDA - Supp Nutrition Assist Prog (SNAP),,Other Payments,No,,2020-11-16,2026-12-24,733659
+Withdrawals,USDA - Supp Nutrition Assist Prog (WIC),,Other Payments,No,,2020-11-16,2026-12-24,41581
+Withdrawals,Unclassified,,Unclassified Payments,No,,2023-10-02,2026-12-24,807920
+Withdrawals,Unemployment Assist - FEMA Lost Wage Pmt,,Other Payments,No,,2020-08-17,2022-09-30,37012
+Withdrawals,Unemployment Insurance Benefits,,Other Payments,No,,2005-10-03,2020-09-18,1314029
+Withdrawals,United States Postal Service (USPS),,Other Payments,No,,2023-10-02,2026-12-24,135490
+Withdrawals,VA - Benefits,,Veterans Programs,No,,2020-01-13,2026-12-24,1172053
+Withdrawals,Veterans Affairs Programs,,Veterans Programs,No,,2012-06-06,2012-06-07,323
+Withdrawals,Veterans Affairs programs,,Veterans Programs,No,,2005-10-03,2020-01-10,626751
+Withdrawals,null,,Excluded: Total Row,No,,2022-04-18,2026-12-24,157308789

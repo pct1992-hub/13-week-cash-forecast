@@ -1,0 +1,15 @@
+BEGIN
+DO
+DROP SCHEMA
+CREATE SCHEMA
+SELECT 414
+ALTER TABLE
+SELECT 495249
+ALTER TABLE
+SELECT 5332
+ALTER TABLE
+COMMIT
+ transaction_type | category | Names With No Line 
+------------------+----------+--------------------
+(0 rows)
+

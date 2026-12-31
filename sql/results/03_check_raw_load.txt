@@ -1,0 +1,8 @@
+           Table            | Rows in the API | Rows Loaded | Unique Rows | First Date | Last Date  | Result 
+----------------------------+-----------------+-------------+-------------+------------+------------+--------
+ deposits_withdrawals       |          495249 |      495249 |      495249 | 2005-10-03 | 2026-12-24 | OK
+ federal_tax_deposits       |           47148 |       47148 |       47148 | 2005-10-03 | 2023-02-13 | OK
+ operating_cash_balance     |           16890 |       16890 |       16890 | 2005-10-03 | 2026-12-24 | OK
+ inter_agency_tax_transfers |            3876 |        3876 |        3876 | 2023-02-14 | 2026-12-24 | OK
+(4 rows)
+

@@ -1,0 +1,30 @@
+{
+  "source": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/",
+  "pulled_at_utc": "2026-12-29T18:41:37+00:00",
+  "tables": {
+    "deposits_withdrawals_operating_cash": {
+      "rows": 495249,
+      "first_date": "2005-10-03",
+      "last_date": "2026-12-24",
+      "sha256": "d1f5d4f778ee6258db8a3da93046096982ee0ee064cf1f8e06fe71c5b5ddae6b"
+    },
+    "operating_cash_balance": {
+      "rows": 16890,
+      "first_date": "2005-10-03",
+      "last_date": "2026-12-24",
+      "sha256": "a2c8acd4db2ded42a07a6fe89599dd01808eef2a544b445a3244166da92c6c0d"
+    },
+    "inter_agency_tax_transfers": {
+      "rows": 3876,
+      "first_date": "2023-02-14",
+      "last_date": "2026-12-24",
+      "sha256": "4f7df90f43d4334c795366278e58cb734da69bd8cb8cba1883fcc7ae7f03affd"
+    },
+    "federal_tax_deposits": {
+      "rows": 47148,
+      "first_date": "2005-10-03",
+      "last_date": "2023-02-13",
+      "sha256": "590d925a1bf0b390efe1f8f97db7e9cdc3339e11d3297078e4ba70f567b0c39f"
+    }
+  }
+}

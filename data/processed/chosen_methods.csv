@@ -1,0 +1,17 @@
+line,method
+Corporate Income Taxes,"Boosted Trees, Longer"
+Customs and Excise Taxes,"Calendar, Longer"
+Defense Vendor Payments,"Boosted Trees, Longer"
+Individual Taxes Not Withheld,"Boosted Trees, Longer"
+Interest on Treasury Securities,"Calendar, Longer"
+Medicaid and Other HHS Programs,"Calendar, Longer"
+Medicare,Baseline
+Other Payments,"Boosted Trees, Longer"
+Other Receipts,"Calendar, Longer"
+Payroll and Employee Benefits,"Calendar, Longer"
+Social Security and SSI,"Calendar, Longer"
+Tax Refunds,"Boosted Trees, Longer"
+Unclassified Payments,"ARIMA, Recent"
+Veterans Programs,"Boosted Trees, Longer"
+Withheld Income and Payroll Taxes,"Boosted Trees, Longer"
+Customs Refunds,Run Rate

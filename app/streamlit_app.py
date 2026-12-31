@@ -159,9 +159,9 @@ else:
     st.warning(plain(f"{about_forecast} The opening balance of {opening} is {source}. The final forecast comes on January 4, 2027, "
                      "with the Treasury's December 31 cash statement."), icon=":material/pending:")
 
-left, right = st.columns([4, 1], vertical_alignment="bottom")
+left, right = st.columns([3, 1], vertical_alignment="bottom")
 left.selectbox("Start From a Ready-Made Case", list(SCENARIOS), key="scenario", on_change=use_scenario)
-right.button("Reset Everything", on_click=reset, width="stretch", icon=":material/restart_alt:")
+right.button("Reset", on_click=reset, width="stretch", icon=":material/restart_alt:")
 st.caption("To set your own assumptions, use the panel on the left. On a phone, tap the arrows at the top left to open it.")
 
 if changes:
@@ -169,19 +169,24 @@ if changes:
 else:
     st.success("**Base case.** These results are the saved forecast, with no changes.", icon=":material/check_circle:")
 
-a, b, c = st.columns(3)
+
+def headline(column, label, value, note):
+    """One headline number. Text wraps in a narrow window, where st.metric would cut it off."""
+    with column.container(border=True, height="stretch"):
+        st.markdown(label)
+        st.header(plain(value), anchor=False)
+        st.caption(plain(note))
+
+
+first, second, third = st.columns(3)
 low = result.lowest
-with a.container(border=True, height="stretch"):
-    st.metric("Lowest Balance", plain(money(result.closing[low])))
-    st.caption(plain(f"At the end of the week of {day(weeks[low])}." + (f" Base case: {money(base.closing.min())}." if cash_changed else "")))
-with b.container(border=True, height="stretch"):
-    st.metric("Chance of Falling Below the Minimum", chance(result.chance_minimum))
-    st.caption(plain(f"In at least one of the 13 weeks, with a minimum of {money(assumptions.minimum)}. "
-                     f"Below {money(FLOOR)}: {chance(result.chance_floor).lower()}."))
-with c.container(border=True, height="stretch"):
-    st.metric("More Borrowing Needed" if result.borrowing.any() else "Borrowing Needed", plain(money(result.needed[-1])))
-    st.caption(plain(f"By April 2, under these assumptions, to stay above {money(assumptions.minimum)} with {assumptions.confidence}% confidence each week."
-                     + (f" This is on top of the {money(result.borrowing.sum())} entered." if result.borrowing.any() else "")))
+headline(first, "Lowest Balance", money(result.closing[low]),
+         f"At the end of the week of {day(weeks[low])}." + (f" Base case: {money(base.closing.min())}." if cash_changed else ""))
+headline(second, "Chance of Falling Below the Minimum", chance(result.chance_minimum),
+         f"In at least one of the 13 weeks, with a minimum of {money(assumptions.minimum)}. Below {money(FLOOR)}: {chance(result.chance_floor).lower()}.")
+headline(third, "More Borrowing Needed" if result.borrowing.any() else "Borrowing Needed", money(result.needed[-1]),
+         f"By April 2, under these assumptions, to stay above {money(assumptions.minimum)} with {assumptions.confidence}% confidence each week."
+         + (f" This is on top of the {money(result.borrowing.sum())} entered." if result.borrowing.any() else ""))
 
 chart_tab, table_tab, bridge_tab, about_tab = st.tabs(["Cash Chart", "13-Week Table", "What Changed", "About"])
 

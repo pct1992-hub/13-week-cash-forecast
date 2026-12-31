@@ -96,7 +96,8 @@ def app():
 
 
 def numbers(page):
-    return [m.value.replace("\\", "") for m in page.metric]
+    """The three headline numbers, which come after the page title."""
+    return [h.value.replace("\\", "") for h in page.main.header[1:4]]
 
 
 def test_page_opens_on_the_saved_forecast(app):
@@ -112,7 +113,7 @@ def test_every_ready_made_case_runs_and_reset_restores_the_base_case(app):
         assert numbers(app) != start, name
         assert "your assumptions, not the saved forecast" in app.info[0].value
     app.number_input(key="minimum").set_value(500).run()
-    next(b for b in app.button if b.label == "Reset Everything").click().run()
+    next(b for b in app.button if b.label == "Reset").click().run()
     assert numbers(app) == start and not app.info
     assert app.number_input(key="minimum").value == 850
 

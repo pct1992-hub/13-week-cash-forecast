@@ -2,6 +2,10 @@
 
 By Peter Thompson
 
+**[Open the Live App: 13-Week Cash Planner](https://pct1992-13-week-cash-forecast.streamlit.app)**
+
+Change growth, payment timing, one-time items, the minimum balance, or borrowing, and see the new result. There is nothing to install and no login. The app goes to sleep when nobody has used it for a while. If you see a sleep message, click the button to wake it and wait about a minute.
+
 > **Status: Draft. The Final Forecast Is Pending January Data.**
 > The numbers below are a draft made on December 29, 2026, with data through December 24. The opening balance is a placeholder. The final forecast will be run on Monday, January 4, 2027, once the US Treasury publishes its December 31 cash statement. It will be saved here before any results for the first week are published, and it will not be changed after that.
 
@@ -50,7 +54,7 @@ The full forecast is in the [Excel workbook](forecasts/draft-2026-12-29/13_week_
 
 ## The App: 13-Week Cash Planner
 
-The app opens on the saved forecast and lets anyone change it. It shows the lowest balance, the chance of falling below the minimum, and the borrowing needed.
+The [app](https://pct1992-13-week-cash-forecast.streamlit.app) opens on the saved forecast and lets anyone change it. It shows the lowest balance, the chance of falling below the minimum, and the borrowing needed.
 
 | What You Can Change | How |
 | --- | --- |
@@ -151,6 +155,5 @@ To start from newer data, run `python src/pull_treasury_data.py` and update the 
 ## Coming Next
 
 - The final forecast on January 4, 2027
-- The app online, so anyone can use it from a link
 - A Power BI dashboard that tracks forecast against actual
 - A report and a one-page summary
